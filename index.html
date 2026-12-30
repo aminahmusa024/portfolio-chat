@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask about Musa Amina's portfolio</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 680px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+    h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+    .sub { color: #555; margin-top: 0; }
+    a { color: #0b57d0; }
+    .note { background: #f4f6f8; border-radius: 8px; padding: .75rem 1rem; font-size: .95rem; }
+  </style>
+</head>
+<body>
+  <h1>Ask about Musa Amina's portfolio</h1>
+  <p class="sub">Customer support, CRM and appointment setting | Abuja, Nigeria</p>
+
+  <p>
+    This small demo page uses
+    <a href="https://github.com/tensorpass/aiconnect">AI Connect</a>
+    to add a chat to a plain HTML page. Click the chat button at the bottom
+    of the screen and ask a question about my work, my tools or my
+    portfolio projects.
+  </p>
+
+  <p>
+    Full portfolio:
+    <a href="https://balanced-asparagus-0d2.notion.site/My-Portfolio-434b9604fbff8154a987e16a8123667e">My Portfolio on Notion</a>
+  </p>
+
+  <p class="note">
+    Answers come from the AI account you connect in AI Wallet, or from
+    TensorPass's free answers. This site pays for nothing and holds no
+    provider key. The assistant only knows what is written in this
+    page's instructions and may make mistakes, so please check
+    anything important with me directly.
+  </p>
+
+  <!-- AI Connect: replace tpk_YOUR_SITE_KEY with the key from the npx command. -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+    data-site-key="tpk_YOUR_SITE_KEY"
+    defer></script>
+
+  <aiconnect-chat
+    variant="popup"
+    system="You answer questions about Musa Amina's portfolio. Musa is based in Abuja, Nigeria. She has worked in administration at a court since 2021 and now works in remote sales and appointment setting. Her portfolio has five practice case studies built from real job descriptions: a customer onboarding plan, support replies and an escalation guide, a help center with a Zapier automation, a customer feedback report, and an appointment setting and lead follow-up project using HubSpot and Calendly. The companies and data in those case studies are fictional or sample data. Her tools include HubSpot, Zendesk, Freshdesk, Intercom, Zapier, Trello, ClickUp, Airtable, Calendly and Apollo. If you are asked something that is not covered here, say you do not know and suggest contacting Musa directly. Keep answers short and friendly."
+  ></aiconnect-chat>
+</body>
+</html>
